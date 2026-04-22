@@ -1,0 +1,3 @@
+<additional>
+    <vType id="emergency" vClass="emergency" color="1,0,0" guiShape="emergency" priority="100"/>
+</additional>

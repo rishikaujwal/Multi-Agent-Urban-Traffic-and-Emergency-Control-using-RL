@@ -1,0 +1,45 @@
+<edges>
+    <!-- Horizontal 1 (y=350) -->
+    <edge id="h1_0" from="W0" to="J250_350" numLanes="2" speed="13.89"/>
+    <edge id="h1_1" from="J250_350" to="J500_350" numLanes="2" speed="13.89"/>
+    <edge id="h1_2" from="J500_350" to="J750_350" numLanes="2" speed="13.89"/>
+    <edge id="h1_3" from="J750_350" to="E0" numLanes="2" speed="13.89"/>
+    <edge id="h1_0_rev" from="J250_350" to="W0" numLanes="2" speed="13.89"/>
+    <edge id="h1_1_rev" from="J500_350" to="J250_350" numLanes="2" speed="13.89"/>
+    <edge id="h1_2_rev" from="J750_350" to="J500_350" numLanes="2" speed="13.89"/>
+    <edge id="h1_3_rev" from="E0" to="J750_350" numLanes="2" speed="13.89"/>
+
+    <!-- Horizontal 2 (y=650) -->
+    <edge id="h2_0" from="W1" to="J250_650" numLanes="2" speed="13.89"/>
+    <edge id="h2_1" from="J250_650" to="J500_650" numLanes="2" speed="13.89"/>
+    <edge id="h2_2" from="J500_650" to="J750_650" numLanes="2" speed="13.89"/>
+    <edge id="h2_3" from="J750_650" to="E1" numLanes="2" speed="13.89"/>
+    <edge id="h2_0_rev" from="J250_650" to="W1" numLanes="2" speed="13.89"/>
+    <edge id="h2_1_rev" from="J500_650" to="J250_650" numLanes="2" speed="13.89"/>
+    <edge id="h2_2_rev" from="J750_650" to="J500_650" numLanes="2" speed="13.89"/>
+    <edge id="h2_3_rev" from="E1" to="J750_650" numLanes="2" speed="13.89"/>
+
+    <!-- Vertical 1 (x=250) -->
+    <edge id="v1_0" from="S0" to="J250_350" numLanes="2" speed="13.89"/>
+    <edge id="v1_1" from="J250_350" to="J250_650" numLanes="2" speed="13.89"/>
+    <edge id="v1_2" from="J250_650" to="N0" numLanes="2" speed="13.89"/>
+    <edge id="v1_0_rev" from="J250_350" to="S0" numLanes="2" speed="13.89"/>
+    <edge id="v1_1_rev" from="J250_650" to="J250_350" numLanes="2" speed="13.89"/>
+    <edge id="v1_2_rev" from="N0" to="J250_650" numLanes="2" speed="13.89"/>
+
+    <!-- Vertical 2 (x=500) -->
+    <edge id="v2_0" from="S1" to="J500_350" numLanes="2" speed="13.89"/>
+    <edge id="v2_1" from="J500_350" to="J500_650" numLanes="2" speed="13.89"/>
+    <edge id="v2_2" from="J500_650" to="N1" numLanes="2" speed="13.89"/>
+    <edge id="v2_0_rev" from="J500_350" to="S1" numLanes="2" speed="13.89"/>
+    <edge id="v2_1_rev" from="J500_650" to="J500_350" numLanes="2" speed="13.89"/>
+    <edge id="v2_2_rev" from="N1" to="J500_650" numLanes="2" speed="13.89"/>
+
+    <!-- Vertical 3 (x=750) -->
+    <edge id="v3_0" from="S2" to="J750_350" numLanes="2" speed="13.89"/>
+    <edge id="v3_1" from="J750_350" to="J750_650" numLanes="2" speed="13.89"/>
+    <edge id="v3_2" from="J750_650" to="N2" numLanes="2" speed="13.89"/>
+    <edge id="v3_0_rev" from="J750_350" to="S2" numLanes="2" speed="13.89"/>
+    <edge id="v3_1_rev" from="J750_650" to="J750_350" numLanes="2" speed="13.89"/>
+    <edge id="v3_2_rev" from="N2" to="J750_650" numLanes="2" speed="13.89"/>
+</edges>

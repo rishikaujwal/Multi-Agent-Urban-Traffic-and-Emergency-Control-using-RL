@@ -1,0 +1,24 @@
+# AI Core
+torch>=2.0.0
+ray[rllib]==2.54.1
+gymnasium>=0.28.1
+traci>=1.18.0
+eclipse-sumo>=1.18.0
+
+# API & Server
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+gunicorn>=21.2.0
+
+# Data & Graphs
+pandas>=2.0.0
+numpy<2.0.0
+networkx>=3.1
+
+# Utilities
+pydantic>=2.0.0
+python-multipart>=0.0.6
+aiofiles>=23.1.0
+redis>=5.0.0
+websockets
+wsproto

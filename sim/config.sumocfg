@@ -1,0 +1,20 @@
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="basic.net.xml"/>
+        <route-files value="basic.rou.xml"/>
+        <additional-files value="emergency.vtype.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="9999"/>
+    </time>
+    <report>
+        <no-step-log value="true"/>
+    </report>
+    <processing>
+        <!-- Disable 'teleporting' so ambulances NEVER vanish if stuck -->
+        <time-to-teleport value="-1"/>
+        <!-- Keep vehicles in sim even if they touch slightly -->
+        <collision.action value="none"/>
+    </processing>
+</configuration>

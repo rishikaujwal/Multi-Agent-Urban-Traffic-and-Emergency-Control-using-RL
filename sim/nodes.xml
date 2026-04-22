@@ -1,0 +1,21 @@
+<nodes>
+    <!-- Boundary Nodes -->
+    <node id="W0" x="0" y="350" type="priority"/>
+    <node id="W1" x="0" y="650" type="priority"/>
+    <node id="E0" x="1000" y="350" type="priority"/>
+    <node id="E1" x="1000" y="650" type="priority"/>
+    <node id="N0" x="250" y="1000" type="priority"/>
+    <node id="N1" x="500" y="1000" type="priority"/>
+    <node id="N2" x="750" y="1000" type="priority"/>
+    <node id="S0" x="250" y="0" type="priority"/>
+    <node id="S1" x="500" y="0" type="priority"/>
+    <node id="S2" x="750" y="0" type="priority"/>
+
+    <!-- Junction Nodes (Digital Twin 1:1) -->
+    <node id="J250_350" x="250" y="350" type="traffic_light"/>
+    <node id="J500_350" x="500" y="350" type="traffic_light"/>
+    <node id="J750_350" x="750" y="350" type="traffic_light"/>
+    <node id="J250_650" x="250" y="650" type="traffic_light"/>
+    <node id="J500_650" x="500" y="650" type="traffic_light"/>
+    <node id="J750_650" x="750" y="650" type="traffic_light"/>
+</nodes>
